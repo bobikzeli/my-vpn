@@ -1,11 +1,20 @@
-name = "cf-worker-ws-dev-0415" # todo
-#name = "cf-worker-connect-test" # todo
-#main = "test/worker/cf-cdn-cgi-trace2.js"
-
-#main = "test/worker/worker-connect-test.js"
-main = "src/worker-vless.js"
-
-compatibility_date = "2024-04-15"
+name = "sgdo"
+main = "_worker.js"
+compatibility_date = "2023-05-26"
+# node_compat = true
+workers_dev = true
+[[routes]]
+pattern = "sg1.apilyolanda.my.id"
+custom_domain = true
+[[routes]]
+pattern = "quiz.int.vidio.com.sg1.apilyolanda.my.id"
+custom_domain = true
+[[routes]]
+pattern = "quiz.vidio.com.sg1.apilyolanda.my.id"
+custom_domain = true
 
 [vars]
-# UUID = "example_dev_token"
+# PROXYIP = "211.230.110.231:50008"
+UUID = "738cfdb1-6b14-4f0c-acf3-241a9e0a2224"
+# SOCKS5 = "127.0.0.1:1080"
+# SOCKS5_RELAY = "true"
