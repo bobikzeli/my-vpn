@@ -1,0 +1,17 @@
+name: "🚀 Feature Request / 功能建议"
+description: "Suggest a new proxy protocol, runtime optimization, or routing enhancement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest enhancements for edgetunnel. / 欢迎为 edgetunnel 提出功能或协议优化建议。
+  - type: textarea
+    id: details
+    attributes:
+      label: "Proposed Feature Details / 功能详情"
+      description: "What new runtime proxies or routing protocols should be added?"
+      placeholder: "Add support for protocol..."
+    validations:
+      required: true
